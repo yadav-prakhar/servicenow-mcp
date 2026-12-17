@@ -75,22 +75,22 @@
 		"@vitest/coverage-v8": "^4.0.18",
 		"msw": "^2.12.7",
 		"prettier": "^3.6.2",
-		"rimraf": "5.0.7",
+		"rimraf": "5.0.10",
 		"tsc-alias": "^1.8.16",
-		"tsx": "4.20.3",
-		"typescript": "5.8.3",
+		"tsx": "4.23.16",
+		"typescript": "5.9.3",
 		"vitest": "^4.0.18"
 	},
 	"dependencies": {
 		"@modelcontextprotocol/core": "2.5.0",
 		"@modelcontextprotocol/node": "2.1.2",
 		"@modelcontextprotocol/server": "2.5.0",
-		"dotenv": "17.2.0",
+		"dotenv": "17.4.2",
 		"html-to-text": "^9.0.5",
-		"pino": "9.7.0",
-		"pino-pretty": "13.0.0",
-		"undici": "7.12.0",
-		"zod": "4.6.5"
+		"pino": "9.14.0",
+		"pino-pretty": "13.2.0",
+		"undici": "7.30.5",
+		"zod": "4.6.7"
 	},
 	"optionalDependencies": {
 		"@napi-rs/keyring": "^2.1.3"
